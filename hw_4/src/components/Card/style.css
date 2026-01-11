@@ -1,0 +1,21 @@
+.cards_container {
+  width: 100%;
+  gap: 20px;
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 300px;
+  overflow: hidden;
+  text-align: center;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
